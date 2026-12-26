@@ -1,27 +1,42 @@
-# Shaman Siddiqui
+<img src="./skyline.svg" width="100%" alt="Shaman Siddiqui · @DevzShaman · Windows apps and developer tools">
 
-I build Windows apps that work offline. My projects help developers see what’s running on their machines and reception teams keep track of who’s waiting.
+### Hey, I’m Shaman 👋
 
-## Selected projects
+I build Windows apps that work offline. Two questions behind my recent projects are *“What’s using port 3000?”* and *“Who’s next in line?”*
 
-<img align="left" width="48" alt="" src="https://raw.githubusercontent.com/DevzShaman/OpenPort/main/public/openport.png">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[OpenPort](https://github.com/DevzShaman/OpenPort)** · Developer tools  
-Find out which process is using a port and monitor local development servers from one dashboard.
+### [OpenPort](https://github.com/DevzShaman/OpenPort)
 
-[See the demo](https://devzshaman.github.io/OpenPort/) · [Download for Windows](https://github.com/DevzShaman/OpenPort/releases)
+[![OpenPort showing a local server and its process](https://raw.githubusercontent.com/DevzShaman/OpenPort/main/site/ports.png)](https://devzshaman.github.io/OpenPort/)
 
----
+Trace a busy port to the process behind it and monitor local development servers.
 
-<img align="left" width="48" alt="" src="https://devzshaman.github.io/openreception-site/mark.png">
+[Watch the demo](https://devzshaman.github.io/OpenPort/) · [Releases](https://github.com/DevzShaman/OpenPort/releases)
 
-**[OpenReception](https://devzshaman.github.io/openreception-site/)** · Front desk software  
-Check in visitors, manage appointments and follow a live queue, even when the internet goes down.
+</td>
+<td width="50%" valign="top">
+
+### [OpenReception](https://devzshaman.github.io/openreception-site/)
+
+[![OpenReception front desk dashboard](https://devzshaman.github.io/openreception-site/overview.png)](https://devzshaman.github.io/openreception-site/#preview)
+
+Check in visitors, manage appointments and see who’s waiting at the front desk.
 
 [Take the product tour](https://devzshaman.github.io/openreception-site/#preview)
 
-## How I build
+</td>
+</tr>
+</table>
 
-For OpenPort, I use Rust to inspect Windows processes and Tauri to connect that code to a React and TypeScript interface.
+### Inside my toolbox
 
-[Email me](mailto:devzshaman@gmail.com) · [Browse my repositories](https://github.com/DevzShaman?tab=repositories)
+`Rust`  `Tauri`  `React`  `TypeScript`  `Tailwind CSS`  `Vite`
+
+In OpenPort, Rust reads process information from Windows. Tauri passes it to a React dashboard so you can see which app owns each port.
+
+---
+
+**Get in touch**  ·  [Email me](mailto:devzshaman@gmail.com)  ·  [Browse my repositories](https://github.com/DevzShaman?tab=repositories)
